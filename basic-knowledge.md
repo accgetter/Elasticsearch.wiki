@@ -1,25 +1,22 @@
 ### Elasticsearch とは？
 
-Luceneをベースとした検索サーバー。
+Luceneをベースとした検索サーバー。<br>
 
 #### Elasticsearchの特徴 
-インターフェースがHTTP。
-トランザクションをサポートしていない。
-スキーマフリー。
-JSON形式。
-全文検索ができる。
-分散処理ができる。
-マルチテナンシー。
-Apache License。
-Apache Solrの次にポピュラーなエンタープライズな検索エンジン
-
-
+インターフェースがHTTP。<br>
+トランザクションをサポートしていない。<br>
+スキーマフリー。<br>
+JSON形式。<br>
+全文検索ができる。<br>
+分散処理ができる。<br>
+マルチテナンシー。<br>
+Apache License。<br>
+Apache Solrの次にポピュラーなエンタープライズな検索エンジン<br>
 
 ※ Lucene
 Lucene（ルシーン）は、Javaで記述された全文検索ソフトウェアである。あらかじめ蓄積した大量のデータから、指定したキーワードを探し出す機能を持つ。Javaのクラスライブラリとして提供される。
 https://ja.wikipedia.org/wiki/Lucene
 
-### 
 
 
 ### 公式リファレンス
