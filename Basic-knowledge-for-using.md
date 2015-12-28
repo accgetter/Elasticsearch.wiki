@@ -5,6 +5,8 @@
 |type|RDBのtable|
 |document|RDBのrecord|
 
+![](https://www.evernote.com/shard/s28/sh/6526b858-c05a-4418-b927-f461f7d8aea5/d263b174b9cd5355dee4f02dc0dfc23b/deep/0/Untitled.png)
+
 ### Analyzer
 Analyzerとは文字列の扱い方の定義。
 定義すべき扱い方は2種類ある。
