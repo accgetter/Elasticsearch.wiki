@@ -1,5 +1,6 @@
-### インストールは簡単
+### インストール
 
+Amazon Linux
 ```
 $ sudo yum update -y
 $ sudo yum -y install gcc* make
@@ -15,3 +16,16 @@ $ #sudo /usr/share/elasticsearch/bin/plugin install elasticsearch/kibana #kibana
 $ #sudo /usr/share/elasticsearch/bin/plugin install elasticsearch/marvel/latest # クエリを実行するコンソールとして elasticsearch marvel plugin を入れておく
 $ sudo service elasticsearch start
 ```
+
+Mac
+```
+$ brew install elasticsearch
+$ /usr/local/bin/plugin -install elasticsearch/marvel/latest
+$ /usr/local/bin/plugin -install polyfractal/elasticsearch-inquisitor
+$ /usr/local/bin/plugin -install elasticsearch/elasticsearch-analysis-kuromoji/2.0.0.RC1
+```
+
+### 参考ページ
+http://engineer.wantedly.com/2014/02/25/elasticsearch-at-wantedly-1.html<br>
+http://code46.hatenablog.com/entry/2014/01/21/115620<br>
+http://qiita.com/ayaniimi213/items/4197a295c13b59166e8c<br>
