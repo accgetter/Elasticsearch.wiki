@@ -8,16 +8,17 @@
 ### Analyzer
 Analyzerとは文字列の扱い方の定義。
 定義すべき扱い方は2種類ある。
-* 1. tokenizer（分割方法）<br>
-   例）
-  * n-gram<br>
-    N(1以上の数字）文字ずつdocumentを区切る
-  * 形態素解析<br>
-    辞書を使って意味のある単語でdocumentを区切る<br>
-  etc<br>
+* 1. tokenizer（分割方法）
+  |名前|説明|
+  |---|---|
+  |n-gram|N(1以上の数字）文字ずつdocumentを区切る|
+  |形態素解析|辞書を使って意味のある単語でdocumentを区切る| 
 　
-* 2. filter（整形処理方法）<br>
-  lowercase, uppercase などの大文字小文字を区別しないなどの設定
+* 2. filter（整形処理方法）
+  |名前|説明|
+  |---|---|
+  |lowercase|小文字にならす| 
+  |uppercase|大文字にならす|
 
 ### Mapping
 データをElasticsearch上でどのようなスキーマとして表現するか定義すること。
