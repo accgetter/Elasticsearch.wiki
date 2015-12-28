@@ -45,29 +45,27 @@ mapping定義の例
           "type": "string",
           "index": "analyzed",
           "analyzer": "ngram_analyzer"
-        },
-        "location": {
-          "type": "string",
-          "index": "analyzed",
-          "analyzer": "kuromoji_analyzer"
         }
       }
     }
   }
 ```
 
+
+[_source](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-source-field.html#mapping-source-field)<br>
+オリジナルのJSONデータを保持しておくかどうかの設定
 ```
 "_source": {
   "enabled": true
 }
 ```
-オリジナルのJSONデータを保持しておくかどうかの設定
-[_source](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-source-field.html#mapping-source-field)
-
+[_all](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-all-field.html#mapping-all-field)<br>
+_allフィールドは、その他のfieldのデータを連結して1つの文字列として保持するfieldです。
+検索時はspace区切りで値を設定して使用します。
+アナライズド、インデックスされますがこの値自体を取得することはできません。
 ```
 "_all": {
   "enabled": true,
   "analyzer": "kuromoji_analyzer"
 },
 ```
-[_all](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-all-field.html#mapping-all-field)
