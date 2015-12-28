@@ -25,6 +25,10 @@ $ /usr/local/bin/plugin -install polyfractal/elasticsearch-inquisitor
 $ /usr/local/bin/plugin -install elasticsearch/elasticsearch-analysis-kuromoji/2.0.0.RC1
 ```
 
+### プラグイン
+
+### 動作確認
+
 ### 参考ページ
 http://engineer.wantedly.com/2014/02/25/elasticsearch-at-wantedly-1.html<br>
 http://code46.hatenablog.com/entry/2014/01/21/115620<br>
