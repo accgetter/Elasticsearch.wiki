@@ -6,16 +6,16 @@
 |document|RDBのrecord|
 
 ### Analyzer
-Analyzerとは文字列の扱い方の定義
-#### 扱い方では2つの処理方法を決める
-* tokenizer（分割方法）
+Analyzerとは文字列の扱い方の定義。
+定義すべき扱い方は2種類ある。
+* 1. tokenizer（分割方法）
   * n-gram<br>
     N(1以上の数字）文字ずつdocumentを区切る
   * 形態素解析<br>
     辞書を使って意味のある単語でdocumentを区切る<br>
   etc<br>
 　
-* filter（整形処理方法）<br>
+* 2. filter（整形処理方法）<br>
   lowercase, uppercase などの大文字小文字を区別しないなどの設定
 
 ### Mapping
