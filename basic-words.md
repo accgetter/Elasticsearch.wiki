@@ -1,9 +1,9 @@
 ### 基本的なデータ構造の概念
-|||
+
 |---|---|
-|index|RDBで言う所の　database|
-|type|RDBで言う所の　table|
-|document|RDBで言う所の　record|
+|index|RDBで言う所のdatabase|
+|type|RDBで言う所のtable|
+|document|RDBで言う所のrecord|
 
 ### analyzer
 文字列の扱い方の定義
