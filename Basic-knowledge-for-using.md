@@ -11,12 +11,11 @@
 Analyzerとは文字列の扱い方の定義。
 定義すべき扱い方は2種類ある。
 
-##### 1. tokenizer（分割方法）
+##### 1. tokenizer（Documentの分割方法）
 |名前|説明|
 |---|---|
 |n-gram|N(1以上の数字）文字ずつdocumentを区切る|
 |形態素解析|辞書を使って意味のある単語でdocumentを区切る| 
-　
 ##### 2. filter（整形処理方法）
 |名前|説明|
 |---|---|
@@ -56,3 +55,19 @@ mapping定義の例
     }
   }
 ```
+
+```
+"_source": {
+  "enabled": true
+}
+```
+オリジナルのJSONデータを保持しておくかどうかの設定
+[_source](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-source-field.html#mapping-source-field)
+
+```
+"_all": {
+  "enabled": true,
+  "analyzer": "kuromoji_analyzer"
+},
+```
+[_all](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-all-field.html#mapping-all-field)
