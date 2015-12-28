@@ -60,9 +60,9 @@ mapping定義の例
 }
 ```
 [_all](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-all-field.html#mapping-all-field)<br>
-_allフィールドは、その他のfieldのデータを連結して1つの文字列として保持するfieldです。
-検索時はspace区切りで値を設定して使用します。
-アナライズド、インデックスされますがこの値自体を取得することはできません。
+_allフィールドは、その他のfieldのデータを連結して1つの文字列として保持するfieldです。<br>
+検索時はspace区切りで値を設定して使用します。<br>
+アナライズド、インデックスされますがこの値自体を取得することはできません。<br>
 ```
 "_all": {
   "enabled": true,
