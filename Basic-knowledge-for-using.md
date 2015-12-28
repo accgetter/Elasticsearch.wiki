@@ -8,7 +8,7 @@
 ### Analyzer
 Analyzerとは文字列の扱い方の定義。
 定義すべき扱い方は2種類ある。
-* 1. tokenizer（分割方法）
+* 1. tokenizer（分割方法）<br>
   例）
   * n-gram<br>
     N(1以上の数字）文字ずつdocumentを区切る
