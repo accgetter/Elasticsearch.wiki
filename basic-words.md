@@ -1,21 +1,21 @@
 ### 基本的なデータ構造の概念
 |名前|意味|
 |---|---|
-|index|RDBで言う所のdatabase|
-|type|RDBで言う所のtable|
-|document|RDBで言う所のrecord|
+|index|RDBのdatabase|
+|type|RDBのtable|
+|document|RDBのrecord|
 
 ### Analyzer
-文字列の扱い方の定義
+Analyzerとは文字列の扱い方の定義
 #### 扱い方では2つの処理方法を決める
 * tokenizer（分割方法）
-  * n-gram
+  * n-gram<br>
     N(1以上の数字）文字ずつdocumentを区切る
-  * 形態素解析
+  * 形態素解析<br>
     辞書を使って意味のある単語でdocumentを区切る<br>
-  etc
+  etc<br>
 　
-* filter（整形処理方法）
+* filter（整形処理方法）<br>
   lowercase, uppercase などの大文字小文字を区別しないなどの設定
 
 ### Mapping
@@ -51,4 +51,3 @@ mapping定義の例
     }
   }
 ```
-
