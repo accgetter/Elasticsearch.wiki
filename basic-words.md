@@ -1,5 +1,6 @@
 ### 基本的なデータ構造の概念
-
+|||
+|---|---|
 |index|RDBで言う所の　database|
 |type|RDBで言う所の　table|
 |document|RDBで言う所の　record|
