@@ -22,4 +22,8 @@ https://ja.wikipedia.org/wiki/Lucene
 ### 公式リファレンス
 https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html
 
+### 参考になるサイト
+実際に動かしながらどんなものか体感できる。<br>
+http://engineer.wantedly.com/2014/02/25/elasticsearch-at-wantedly-1.html
+
 
