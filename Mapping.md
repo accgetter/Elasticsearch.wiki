@@ -12,7 +12,8 @@ PUT /{index}
     }
 }
 ```
-indexに縛らずtype縛りでmapping
+複数indexのtype縛りでmapping<br>
+{index}の部分はワイルドカードで設定
 ```
 PUT /{index}/_mapping/{type}
 {
