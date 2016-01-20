@@ -1,3 +1,29 @@
+## Mapping基本
+特定のindexにmapping
+```
+PUT /{index}
+{
+    "mappings": {
+        "{type}": {
+            "properties" : {
+                "xxx" : { "type" : "string"}
+            }
+        }
+    }
+}
+```
+indexに縛らずtype縛りでmapping
+```
+PUT /{index}/_mapping/{type}
+{
+      "properties": {
+        "xxx": {
+          "type": "string"
+        }
+      }
+}
+```
+
 ## 文字列の完全一致での検索をするためのMapping
 下記のようなマッピングをして、analyzed　をしないようにする
 ```
