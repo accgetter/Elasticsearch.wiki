@@ -42,9 +42,9 @@ PUT /_template/template_1
     }
 }
 ```
-"_default_" の場合すべてのtypeに適用される<br>
+```_default_``` の場合すべてのtypeに適用される<br>
 [ Default Mapping](https://www.elastic.co/guide/en/elasticsearch/guide/current/default-mapping.html#default-mapping)<br>
-"template" : "*"<br>
+```"template" : "*"```<br>
 [Index Templates](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-templates.html#indices-templates)<br>
 "template_1" という名前でmapping情報を定義しておき、"template" : "*"のワイルドカードは、<br>
 index名の指定になっている。この場合どんな名前のindexが作成されても適用される。
