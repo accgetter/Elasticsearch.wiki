@@ -42,7 +42,7 @@ PUT /_template/template_1
     }
 }
 ```
-_default_ の場合すべてのtypeに適用される<br>
+"_default_" の場合すべてのtypeに適用される<br>
 [ Default Mapping](https://www.elastic.co/guide/en/elasticsearch/guide/current/default-mapping.html#default-mapping)<br>
 "template" : "*"<br>
 [Index Templates](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-templates.html#indices-templates)<br>
