@@ -28,17 +28,19 @@ PUT /{index}/_mapping/{type}
 ## 文字列の完全一致での検索をするためのMapping
 下記のようなマッピングをして、analyzed　をしないようにする
 ```
-curl -XPUT 'http://localhost:9200/point-access' -d \
-'{
-    "template": "*",
-    "mappings": {
-        "_default_": {
-            "_source": { "compress": true },
+PUT /_template/template_1
+{
+    "template" : "*",
+    "mappings" : {
+        "_default_" : {
+            "_source" : { "compress" : true },
             "properties" : {
                 "referer" : { "type" : "string", "index" : "not_analyzed" },
                 "url" : { "type" : "string", "index" : "not_analyzed" }
             }
         }
     }
-}'
+}
 ```
+_default_ の場合すべてのtypeに適用される<br>
+[ Default Mapping](https://www.elastic.co/guide/en/elasticsearch/guide/current/default-mapping.html#default-mapping)<br>
