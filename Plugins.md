@@ -1,0 +1,12 @@
+## Plugins
+
+
+### knapsack
+データ export import 用 PLUGIN<br>
+[https://github.com/jprante/elasticsearch-knapsack](https://github.com/jprante/elasticsearch-knapsack)
+
+#### install command （elastic version 2.1.0 の場合）
+```
+$ sudo /usr/share/elasticsearch/bin/plugin install http://xbib.org/repository/org/xbib/elasticsearch/plugin/elasticsearch-knapsack/2.1.0.0/elasticsearch-knapsack-2.1.0.0-plugin.zip
+```
+
