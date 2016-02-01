@@ -9,4 +9,8 @@
 ```
 $ sudo /usr/share/elasticsearch/bin/plugin install http://xbib.org/repository/org/xbib/elasticsearch/plugin/elasticsearch-knapsack/2.1.0.0/elasticsearch-knapsack-2.1.0.0-plugin.zip
 ```
-
+#### exoprt
+```
+$ curl -XPOST http://localhost:9200/[index_name]/[type_name]/_export
+$ curl -XPOST http://localhost:9200/[index_name]/_export
+```
