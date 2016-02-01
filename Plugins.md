@@ -16,8 +16,9 @@ $ curl -XPOST http://localhost:9200/[index_name]/_export
 ```
 
 #### import
-ダンプファイルをESのパスにおいて下記を実行
+ダンプファイルをexportにて吐き出される場所
+（/var/log/elasticsearch/xxx.tar.gz）において下記実行
 ```
-curl -XPOST localhost:9200/[index_name]/[type_name]/_import
-curl -XPOST localhost:9200/[index_name]/_import
+curl -XPOST 'localhost:9200/[index_name]/[type_name]/_import'
+curl -XPOST 'localhost:9200/[index_name]/_import'
 ```
