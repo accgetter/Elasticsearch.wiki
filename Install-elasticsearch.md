@@ -23,6 +23,11 @@ $ brew install elasticsearch
 $ /usr/local/bin/plugin -install elasticsearch/marvel/latest
 $ /usr/local/bin/plugin -install polyfractal/elasticsearch-inquisitor
 $ /usr/local/bin/plugin -install elasticsearch/elasticsearch-analysis-kuromoji/2.0.0.RC1
+
+$ cd ~/Downloads/elasticsearch-2.1.1
+$ bin/plugin install mobz/elasticsearch-head
+$ bin/plugin install license
+$ bin/plugin install marvel-agent file:///opt/marvel-agent-2.0.0.zip
 ```
 
 ### プラグイン
