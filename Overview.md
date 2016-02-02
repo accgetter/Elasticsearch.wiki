@@ -24,6 +24,6 @@ https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html
 
 ### 参考になるサイト
 実際に動かしながらどんなものか体感できる。<br>
-http://engineer.wantedly.com/2014/02/25/elasticsearch-at-wantedly-1.html
-
+http://engineer.wantedly.com/2014/02/25/elasticsearch-at-wantedly-1.html<br>
+http://morizyun.github.io/blog/elasticsearch-kibana-setup-mac/<br>
 
