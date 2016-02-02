@@ -22,3 +22,6 @@ $ curl -XPOST http://localhost:9200/[index_name]/_export
 curl -XPOST 'localhost:9200/[index_name]/[type_name]/_import'
 curl -XPOST 'localhost:9200/[index_name]/_import'
 ```
+
+### Sense
+[https://www.elastic.co/guide/en/sense/current/introduction.html](https://www.elastic.co/guide/en/sense/current/introduction.html)
