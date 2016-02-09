@@ -54,3 +54,8 @@ index名の指定になっている。この場合どんな名前のindexが作�
 ```
 $ curl -XDELETE 'localhost:9200/_mapping'
 ```
+
+## mapping の確認方法
+```
+$ curl -XGET 'localhost:9200/_all/_mapping'
+```
