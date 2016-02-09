@@ -54,21 +54,38 @@ index名の指定になっている。この場合どんな名前のindexが作�
 ```
 {"error":{"root_cause":[{"type":"merge_mapping_exception","reason":"Merge failed with failures {[mapper [referer] has different [index] values, mapper [referer] has different [doc_values] values, cannot change from disabled to enabled, mapper [referer] has different [analyzer], mapper [referer] is used by multiple types. Set update_all_types to true to update [omit_norms] across all types., mapper [referer] is used by multiple types. Set update_all_types to true to update [search_analyzer] across all types., mapper [referer] is used by multiple types. Set update_all_types to true to update [search_quote_analyzer] across all types., mapper [url] has different [index] values, mapper [url] has different [doc_values] values, cannot change from disabled to enabled, mapper [url] has different [analyzer], mapper [url] is used by multiple types. Set update_all_types to true to update [omit_norms] across all types., mapper [url] is used by multiple types. Set update_all_types to true to update [search_analyzer] across all types., mapper [url] is used by multiple types. Set update_all_types to true to update [search_quote_analyzer] across all types.]}"}],"type":"merge_mapping_exception","reason":"Merge failed with failures {[mapper [referer] has different [index] values, mapper [referer] has different [doc_values] values, cannot change from disabled to enabled, mapper [referer] has different [analyzer], mapper [referer] is used by multiple types. Set update_all_types to true to update [omit_norms] across all types., mapper [referer] is used by multiple types. Set update_all_types to true to update [search_analyzer] across all types., mapper [referer] is used by multiple types. Set update_all_types to true to update [search_quote_analyzer] across all types., mapper [url] has different [index] values, mapper [url] has different [doc_values] values, cannot change from disabled to enabled, mapper [url] has different [analyzer], mapper [url] is used by multiple types. Set update_all_types to true to update [omit_norms] across all types., mapper [url] is used by multiple types. Set update_all_types to true to update [search_analyzer] across all types., mapper [url] is used by multiple types. Set update_all_types to true to update [search_quote_analyzer] across all types.]}"},"status":400}
 ```
-その他のindexも同時に上書きするように
+indexのバックアップをとって、削除、そしてmapping、そしてimportでいけました。
 ```
-PUT point-*/_mapping/access
-{
+curl -XPUT 'localhost:9200/point-2016.02.04' -d \
+'{
+  "mappings": {
+    "access": {
       "properties": {
-        "referer": {
+        "url": { 
           "type": "string",
           "index" : "not_analyzed"
         },
-        "url": {
+        "referer": { 
           "type": "string",
           "index" : "not_analyzed"
         }
       }
+    },
+    "ap": {
+      "properties": {
+        "url": { 
+          "type": "string",
+          "index" : "not_analyzed"
+        },
+        "referer": { 
+          "type": "string",
+          "index" : "not_analyzed"
+        }
+      }
+    }
+  }
 }
+'
 ```
 
 ## mapping の確認方法
