@@ -47,4 +47,10 @@ PUT /_template/template_1
 ```"template" : "*"```<br>
 [Index Templates](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-templates.html#indices-templates)<br>
 "template_1" という名前でmapping情報を定義しておき、"template" : "*"のワイルドカードは、<br>
-index名の指定になっている。この場合どんな名前のindexが作成されても適用される。
+index名の指定になっている。この場合どんな名前のindexが作成されても適用される。<br>
+
+## mapping のやり直し
+けしてからmappingしなおす？
+```
+$ curl -XDELETE 'localhost:9200/_mapping'
+```
